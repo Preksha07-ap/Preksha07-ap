@@ -125,8 +125,4 @@ Outside development, I enjoy painting, experimenting with different art forms an
 → [X / Twitter](https://x.com/preksha_ap)
 
 ---
-### // Most used languages
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Preksha07-ap&layout=compact&theme=dark&hide_border=true)
-
----
 `building · learning · experimenting · improving`
